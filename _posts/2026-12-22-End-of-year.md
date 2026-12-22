@@ -41,7 +41,7 @@ We're looking forward to continuing this journey in 2027, with new developments.
 Here's to another year of open science and impactful climate research! 🌍
 
 Watch the end of year ESMValTool video on YouTube!
-<iframe class="video__iframe" width="736" height="360" data-src="https://www.youtube-nocookie.com/embed/06MtSkyrH9w" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen" ></iframe>
+<iframe class="video__iframe" width="736" height="360" data-src="https://www.youtube-nocookie.com/embed/06MtSkyrH9w?si=qfs7VC3B0immGz1K" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen" ></iframe>
 
 We've embedded content from YouTube here. As YouTube collects personal data and tracks your viewing behavior, we'll only load the video after you consent to their use of cookies and the technologies described in their privacy policy.
 <script src="../assets/js/video.js"></script>
