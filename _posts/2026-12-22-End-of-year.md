@@ -40,8 +40,29 @@ We're looking forward to continuing this journey in 2027, with new developments.
 
 Here's to another year of open science and impactful climate research! 🌍
 
-Watch the end of year ESMValTool video on YouTube!
-<iframe class="video__iframe" width="736" height="360" data-src="https://www.youtube-nocookie.com/embed/06MtSkyrH9w?si=qfs7VC3B0immGz1K" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen" ></iframe>
+Watch the end of year [ESMValTool video](https://www.youtube-nocookie.com/embed/06MtSkyrH9w?si=qfs7VC3B0immGz1K) on YouTube!
 
-We've embedded content from YouTube here. As YouTube collects personal data and tracks your viewing behavior, we'll only load the video after you consent to their use of cookies and the technologies described in their privacy policy.
+<link rel="stylesheet" type="text/css" href="../assets/css/video.css">
+
+<div class="video" style="background-image: url('../assets/img/esmvaltool_end_of_year_preview.jpg')">
+  <iframe
+    class="video__iframe"
+    width="736"
+    height="360"
+    data-src="https://www.youtube-nocookie.com/embed/06MtSkyrH9w?si=qfs7VC3B0immGz1K"
+    frameborder="0"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen="allowfullscreen"
+  ></iframe>
+  <form class="video__notice">
+    <p>
+      We've embedded content from YouTube here. As YouTube collects personal data and tracks your
+      viewing behavior, we'll only load the video after you consent to their use of cookies and
+      the technologies described in their
+      <a href="https://www.youtube.com/t/privacy">privacy policy</a>.
+    </p>
+	<input id="user_consent" type="button" value="Allow content from YouTube" onclick="activateVideos();" />
+  </form>
+</div>
+
 <script src="../assets/js/video.js"></script>
