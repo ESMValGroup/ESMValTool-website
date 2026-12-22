@@ -34,7 +34,7 @@ ESMValTool and ESMValCore 2.14.0 and 2.15.0 are now available, with version 2.16
 
 #### 🌱 Community impact
 
-We're particularly proud that 21 diagnostics from ESMValTool were included in the REF (Research Excellence Framework [Rapid Evaluation Framework](https://wcrp-cmip.org/cmip-phases/cmip7/rapid-evaluation-framework/)), demonstrating the value and impact of our tools in supporting climate and Earth system science research.
+We're particularly proud that 21 diagnostics from ESMValTool were included in the REF ([Rapid Evaluation Framework](https://wcrp-cmip.org/cmip-phases/cmip7/rapid-evaluation-framework/)), demonstrating the value and impact of our tools in supporting climate and Earth system science research.
 These numbers represent much more than commits, issues and releases. They reflect the dedication of developers, scientists, reviewers and users who work together to make scientific software more robust, accessible and reproducible.
 A huge THANK YOU to everyone who contributed in 2026 – whether through code, reviews, testing, documentation or community discussions. Every contribution matters!
 We're looking forward to continuing this journey in 2027, with new developments, the upcoming v2.16.0 release and many more opportunities for collaboration.
